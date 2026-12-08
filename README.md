@@ -1,9 +1,9 @@
 # Real-Time Vehicle Dynamics Constrained MPC & Robust Tube-MPC (+ 12 C++17 Labs)
 
-[![Full 14-in-1 Source on Gumroad](https://img.shields.io/badge/Gumroad-Full%2014--in--1%20Source%20%2439%20Early--Bird-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black)](https://gumroadalbert.gumroad.com/l/vehicle-tube-mpc-cpp17)
+[![Full 14-in-1 Source on Gumroad](https://img.shields.io/badge/Gumroad-Full%2014--in--1%20Source%20%2439%20Launch-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black)](https://gumroadalbert.gumroad.com/l/vehicle-tube-mpc-cpp17)
 [![Free ROS 2 Debug Skill](https://img.shields.io/badge/Free%20%240%2B-ROS%202%20Autonomy%20Debug%20Skill-22C55E?style=for-the-badge)](https://gumroadalbert.gumroad.com/l/autonomy-debug)
 
-> **Showcase & Whitepaper Repository:** This public repository hosts the live demonstration media, wet-road crosswind head-to-head benchmarks, and both LaTeX theory manuals. Full **C++17 (Eigen3 only) + Pure-NumPy Python + 0-Toolbox Base MATLAB + 12 Progressive C++17 MPC Labs** source code is available on [Gumroad ($39 Early-Bird, regularly $59)](https://gumroadalbert.gumroad.com/l/vehicle-tube-mpc-cpp17).
+> **Showcase & Whitepaper Repository:** This public repository hosts the live demonstration media, wet-road crosswind head-to-head benchmarks, and both LaTeX theory manuals. Full **C++17 (Eigen3 only) + Pure-NumPy Python + 0-Toolbox Base MATLAB + 12 Progressive C++17 MPC Labs** source code is available on [Gumroad (Launch price: $39)](https://gumroadalbert.gumroad.com/l/vehicle-tube-mpc-cpp17).
 
 ![Vehicle Dynamics Robust Tube-MPC Showdown](docs/media/tube_mpc_demo.gif)
 
@@ -36,7 +36,7 @@ Our **Zero-OSQP Pure Eigen3 Adaptive-Restart FISTA Box-QP** Dual-Robust Tube-MPC
 
 ## Get the Complete 14-in-1 Source Bundle
 
-👉 **[Download C++17 + Pure NumPy + 0-Toolbox MATLAB + 12 C++ Labs ZIP ($39 Early-Bird)](https://gumroadalbert.gumroad.com/l/vehicle-tube-mpc-cpp17)**
+👉 **[Download C++17 + Pure NumPy + 0-Toolbox MATLAB + 12 C++ Labs ZIP (Launch price: $39)](https://gumroadalbert.gumroad.com/l/vehicle-tube-mpc-cpp17)**
 
 ---
 
